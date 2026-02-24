@@ -1,0 +1,2 @@
+# autopsy--dynamic-modular-integration-framework--dmif-
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'Dynamic Modular Integration Framework (DMIF)' FAILED.MASTER REFLECTION: QUALITY_SCORE: 2XP_AWARDED: 50NEW_TOPIC: SKILLS: [debugging, system_design, analysis]METRICS:Coordination: 3Technical Complexity: 8Efficiency: 2Clarity: 5SUGGEST_UI: TrueSUGGESTION_TITLE: ORIGINAL ERROR LOGS:Ollama model did not return
